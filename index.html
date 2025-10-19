@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Collapsible Sidebar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <aside id="sidebar" class="collapsed">
+        <div class="sidebar-header">
+            <div class="toggle-btn-wrapper"> 
+                <button id="sidebar-toggle" class="toggle-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <div class="logo-placeholder">
+                <span class="logo-icon-wrapper">
+                    <span class="logo-text"><i class="fa-brands fa-slack"></i></span> </span>
+                <div class="account-info">
+                    <span class="account-name">Fatima's.design</span>
+                    <span class="account-status">My Account</span>
+                </div>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <ul class="nav-links">
+                <li class="nav-header">MENU</li> 
+                <li class="nav-item active">
+                    <a href="#"><i class="fas fa-home icon-color-1"></i><span class="link-text">Home</span></a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-pencil-alt icon-color-2"></i><span class="link-text">Post</span></a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-envelope icon-color-3"></i><span class="link-text">Messages</span></a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-users icon-color-4"></i><span class="link-text">Friends</span></a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-bell icon-color-5"></i><span class="link-text">Notifications</span></a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-user-friends icon-color-3"></i><span class="link-text">Group</span></a>
+                </li>
+
+                <li class="nav-header">MORE</li> 
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-file-alt icon-color-4"></i><span class="link-text">Pages</span></a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-gamepad icon-color-5"></i><span class="link-text">Games</span></a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-chart-line icon-color-1"></i><span class="link-text">Analytics</span></a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-cog icon-color-2"></i><span class="link-text">Settings</span></a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-sign-out-alt icon-color-3"></i><span class="link-text">Logout</span></a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main id="main-content">
+        <div class="hero-section">
+            <h1 class="hero-title">EXPANDABLE SIDEBAR MENU</h1>
+            <h2 class="hero-subtitle">NAVIGATION ON THE LEFT SIDE</h2>
+            <button class="purchase-btn" onclick="toggleSidebar()" >Click Me</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
